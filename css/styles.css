@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --color-primary: #ffffff; 
+    --color-secondary: #b3b3cc;
+    --bg-dark: #1a1a2e;
+    --bg-card: #2b2b40;
+    --text-light: #fff;
+    --text-dark: #1a1a2e;
+}
+
+
+body {
+    background-color: var(--bg-dark);
+    font-family: sans-serif;
+    color: var(--text-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+.cartaovisita {
+    background-color: var(--bg-card);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    max-width: 450px;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    object-fit: cover;
+    border: 4px solid #e9e9e9;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+.nome {
+    font-size: 2.5em;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: var(--text-light);
+}
+
+.descricao {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: var(--color-secondary);
+    align-items: center;
+}
+
+.introducao {
+    font-size: 1em;
+    line-height: 1.6;
+    max-width: 400px;
+    margin-bottom: 30px;
+}
+
+.links-container {
+    width: 100%;
+    max-width: 300px; 
+    align-items: center;
+}
+
+.links-container ul {
+    list-style: none; 
+}
+
+.links-container li {
+    margin-bottom: 15px;
+}
+
+.links-container a {
+    display: block; 
+    padding: 12px;
+    text-decoration: none;
+    color: #1a1a2e; 
+    background-color: #ebebeb; 
+    border-radius: 8px;
+    transition: background-color 0.3s ease;
+    font-weight: bold;
+    
+}
+.links-container a:hover {
+    background-color: #d4d4d4;
+}
+
+.light-theme {
+    --bg-dark: #ffffff;
+    --bg-card: #f0f0f0;
+    --text-light: #1a1a2e;
+    --text-dark: #1a1a2e;
+}
+
+.light-theme .nome,
+.light-theme .descricao,
+.light-theme .introducao,
+.light-theme .linguagens h3 {
+    color: var(--text-dark);             
+}
+
+.light-theme .cartaovisita {
+    background-color: var(--color-primary);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#theme-button {
+    padding: 10px 20px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--color-secondary);
+    color:var(--text-dark);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#theme-button:hover {
+    background-color: var(--color-secondary);
+}
+
+.linguagens {
+    margin-bottom: 25px;
+}
+
+.linguagens h3 {
+    margin-bottom: 10px;
+    font-size: 1.1em;
+    color: var(--color-secondary);
+}
+
+
+#lista-linguagens {
+    display: flex; 
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+#lista-linguagens li {
+    background-color: var(--bg-dark);
+    color: var(--text-light); 
+    padding: 5px 10px;
+    margin: 4px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    font-weight: 600;
+}
+
+.status-badge {
+    background-color: #359e54;
+    color: var(--text-light);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 500px) {
+    .card-container {
+        padding: 30px 15px; 
+    }
+
+    .nome {
+        font-size: 2em; 
+    }
+
+    .links-container a {
+        padding: 10px;
+    }
+}
